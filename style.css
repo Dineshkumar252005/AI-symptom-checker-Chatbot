@@ -1,0 +1,113 @@
+/* =============================
+   Global Styles
+   ============================= */
+body {
+    background-color: #f9fafb; /* Neutral light gray background */
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #1f2937; /* Gray-800 for better contrast */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* =============================
+   Headings
+   ============================= */
+h1 {
+    color: #2563eb; /* Tailwind Blue-600 */
+    text-align: center;
+    font-size: 2.5rem !important;
+    font-weight: 700;
+    margin-bottom: 1.2rem;
+    letter-spacing: -0.5px;
+}
+
+h2, h3 {
+    color: #059669; /* Emerald Green */
+    font-weight: 600;
+    margin-top: 1.5rem;
+    margin-bottom: 0.8rem;
+}
+
+/* =============================
+   Text & Paragraphs
+   ============================= */
+.stMarkdown p {
+    font-size: 1rem;
+    color: #374151; /* Gray-700 */
+    margin-bottom: 0.8rem;
+}
+
+/* =============================
+   Input Fields
+   ============================= */
+.stTextInput > div > div > input {
+    border: 2px solid #2563eb;
+    border-radius: 10px;
+    padding: 0.7rem 1rem;
+    font-size: 1rem;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.stTextInput > div > div > input:focus {
+    border-color: #1e40af; /* Darker blue on focus */
+    box-shadow: 0 0 6px rgba(37, 99, 235, 0.4);
+    outline: none;
+}
+
+/* =============================
+   Buttons
+   ============================= */
+.stButton button {
+    background: linear-gradient(90deg, #2563eb, #1e40af);
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 12px;
+    padding: 0.6rem 1.4rem;
+    border: none;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: transform 0.2s ease, background 0.3s ease;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stButton button:hover {
+    background: linear-gradient(90deg, #1e40af, #1e3a8a);
+    transform: scale(1.05);
+}
+
+.stButton button:active {
+    transform: scale(0.97);
+}
+
+/* =============================
+   Alerts & Notifications
+   ============================= */
+.stAlert {
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin: 1rem 0;
+}
+
+/* Info */
+.stAlert[data-baseweb="notification"][kind="info"] {
+    background-color: #ecfdf5; /* Light green */
+    border-left: 6px solid #10b981;
+    color: #065f46;
+}
+
+/* Warning */
+.stAlert[data-baseweb="notification"][kind="warning"] {
+    background-color: #fff7ed; /* Light orange */
+    border-left: 6px solid #f97316;
+    color: #7c2d12;
+}
+
+/* Error */
+.stAlert[data-baseweb="notification"][kind="error"] {
+    background-color: #fef2f2; /* Light red */
+    border-left: 6px solid #dc2626;
+    color: #7f1d1d;
+}

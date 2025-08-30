@@ -1,0 +1,198 @@
+{
+    "headache": {
+        "possible_conditions": "Migraine, Tension Headache, Dehydration",
+        "advice": "Drink water, rest, and consult doctor if persistent"
+    },
+    "fever": {
+        "possible_conditions": "Flu, Infection, Heatstroke",
+        "advice": "Stay hydrated, take paracetamol if high fever, consult doctor if >3 days"
+    },
+    "cough": {
+        "possible_conditions": "Common Cold, Bronchitis, Asthma",
+        "advice": "Avoid dust, drink warm fluids, consult doctor if severe"
+    },
+    "chest pain": {
+        "possible_conditions": "Heart Attack, Angina, Acid Reflux",
+        "advice": "Seek emergency care immediately if severe"
+    },
+    "fatigue": {
+        "possible_conditions": "Anemia, Thyroid Issues, Stress",
+        "advice": "Get enough sleep, check blood tests, consult physician"
+    },
+    "sore throat": {
+        "possible_conditions": "Tonsillitis, Flu, COVID-19",
+        "advice": "Gargle with warm salt water, consult doctor if persists"
+    },
+    "shortness of breath": {
+        "possible_conditions": "Asthma, Pneumonia, Heart Disease",
+        "advice": "Use inhaler if prescribed, seek emergency care"
+    },
+    "stomach pain": {
+        "possible_conditions": "Ulcer, Gastritis, Food Poisoning",
+        "advice": "Avoid spicy food, consult doctor if pain is severe"
+    },
+    "dizziness": {
+        "possible_conditions": "Low BP, Vertigo, Dehydration",
+        "advice": "Sit or lie down, drink water, consult doctor if frequent"
+    },
+    "back pain": {
+        "possible_conditions": "Muscle Strain, Slip Disc, Arthritis",
+        "advice": "Take rest, physiotherapy, consult orthopedist if chronic"
+    },
+    "rash": {
+        "possible_conditions": "Allergy, Chickenpox, Skin Infection",
+        "advice": "Apply calamine lotion, consult dermatologist if spreading"
+    },
+    "nausea": {
+        "possible_conditions": "Food Poisoning, Pregnancy, Motion Sickness",
+        "advice": "Drink ginger tea, avoid oily foods, consult doctor"
+    },
+    "vomiting": {
+        "possible_conditions": "Gastroenteritis, Migraine, Food Allergy",
+        "advice": "Stay hydrated, take ORS, consult doctor if severe"
+    },
+    "diarrhea": {
+        "possible_conditions": "Food Poisoning, IBS, Infection",
+        "advice": "Drink ORS, avoid street food, consult doctor if prolonged"
+    },
+    "constipation": {
+        "possible_conditions": "Low Fiber Diet, IBS, Dehydration",
+        "advice": "Eat fiber-rich foods, drink water, exercise regularly"
+    },
+    "joint pain": {
+        "possible_conditions": "Arthritis, Injury, Autoimmune Disease",
+        "advice": "Use warm compress, pain relief, consult doctor if persistent"
+    },
+    "swelling": {
+        "possible_conditions": "Injury, Kidney Disease, Allergy",
+        "advice": "Elevate swollen area, consult doctor if severe"
+    },
+    "weight loss": {
+        "possible_conditions": "Hyperthyroidism, Diabetes, Cancer",
+        "advice": "Check blood sugar and thyroid, consult doctor"
+    },
+    "weight gain": {
+        "possible_conditions": "Hypothyroidism, PCOS, Overeating",
+        "advice": "Exercise daily, balanced diet, consult doctor"
+    },
+    "insomnia": {
+        "possible_conditions": "Stress, Anxiety, Depression",
+        "advice": "Practice sleep hygiene, relaxation, consult psychiatrist"
+    },
+    "night sweats": {
+        "possible_conditions": "Tuberculosis, Hormonal Changes, Infections",
+        "advice": "Consult physician for proper evaluation"
+    },
+    "blurred vision": {
+        "possible_conditions": "Diabetes, Eye Strain, Glaucoma",
+        "advice": "Get eye test, consult ophthalmologist"
+    },
+    "hearing loss": {
+        "possible_conditions": "Ear Infection, Wax Build-up, Aging",
+        "advice": "Avoid loud sounds, consult ENT specialist"
+    },
+    "runny nose": {
+        "possible_conditions": "Common Cold, Allergy, Sinusitis",
+        "advice": "Use steam inhalation, consult doctor if >7 days"
+    },
+    "nosebleed": {
+        "possible_conditions": "Dry Climate, Hypertension, Trauma",
+        "advice": "Pinch nose, lean forward, consult doctor if frequent"
+    },
+    "itchy eyes": {
+        "possible_conditions": "Allergy, Conjunctivitis, Dry Eyes",
+        "advice": "Use artificial tears, consult ophthalmologist"
+    },
+    "burning urination": {
+        "possible_conditions": "UTI, Kidney Stones, STD",
+        "advice": "Drink water, consult urologist"
+    },
+    "frequent urination": {
+        "possible_conditions": "Diabetes, UTI, Pregnancy",
+        "advice": "Check sugar levels, consult doctor"
+    },
+    "loss of appetite": {
+        "possible_conditions": "Infection, Cancer, Depression",
+        "advice": "Eat small frequent meals, consult doctor if persistent"
+    },
+    "memory loss": {
+        "possible_conditions": "Alzheimer’s, Vitamin Deficiency, Stroke",
+        "advice": "Cognitive exercises, consult neurologist"
+    },
+    "tremors": {
+        "possible_conditions": "Parkinson’s Disease, Anxiety, Thyroid Issues",
+        "advice": "Consult neurologist for evaluation"
+    },
+    "palpitations": {
+        "possible_conditions": "Anxiety, Heart Arrhythmia, Thyroid Issues",
+        "advice": "Avoid caffeine, consult cardiologist"
+    },
+    "swollen lymph nodes": {
+        "possible_conditions": "Infection, Cancer, Autoimmune Disease",
+        "advice": "Consult doctor for proper diagnosis"
+    },
+    "yellow skin": {
+        "possible_conditions": "Jaundice, Liver Disease, Hepatitis",
+        "advice": "Consult hepatologist immediately"
+    },
+    "dry skin": {
+        "possible_conditions": "Dehydration, Hypothyroidism, Eczema",
+        "advice": "Use moisturizer, drink water, consult doctor"
+    },
+    "hair loss": {
+        "possible_conditions": "Alopecia, Stress, Hormonal Changes",
+        "advice": "Balanced diet, consult dermatologist"
+    },
+    "chills": {
+        "possible_conditions": "Malaria, Flu, Dengue",
+        "advice": "Take rest, drink fluids, consult doctor if recurring"
+    },
+    "leg cramps": {
+        "possible_conditions": "Dehydration, Electrolyte Imbalance, Poor Circulation",
+        "advice": "Drink water, stretch, consult doctor"
+    },
+    "cold hands and feet": {
+        "possible_conditions": "Poor Circulation, Hypothyroidism, Anemia",
+        "advice": "Keep warm, consult doctor"
+    },
+    "persistent cough": {
+        "possible_conditions": "Tuberculosis, Lung Cancer, Asthma",
+        "advice": "Consult pulmonologist for check-up"
+    },
+    "difficulty swallowing": {
+        "possible_conditions": "Throat Cancer, GERD, Stroke",
+        "advice": "Seek ENT consultation immediately"
+    },
+    "swollen ankles": {
+        "possible_conditions": "Kidney Disease, Heart Failure, Pregnancy",
+        "advice": "Elevate legs, consult doctor"
+    },
+    "excessive thirst": {
+        "possible_conditions": "Diabetes, Dehydration, Kidney Issues",
+        "advice": "Drink water, check sugar levels, consult doctor"
+    },
+    "mouth ulcers": {
+        "possible_conditions": "Vitamin Deficiency, Stress, Oral Cancer",
+        "advice": "Use medicated mouthwash, consult dentist if recurrent"
+    },
+    "irregular heartbeat": {
+        "possible_conditions": "Arrhythmia, Anxiety, Heart Disease",
+        "advice": "Consult cardiologist"
+    },
+    "dark urine": {
+        "possible_conditions": "Jaundice, Dehydration, Liver Issues",
+        "advice": "Increase water intake, consult doctor"
+    },
+    "difficulty speaking": {
+        "possible_conditions": "Stroke, Brain Injury, Nerve Damage",
+        "advice": "Seek emergency care immediately"
+    },
+    "loss of balance": {
+        "possible_conditions": "Vertigo, Stroke, Neurological Issues",
+        "advice": "Consult neurologist"
+    },
+    "fainting": {
+        "possible_conditions": "Low BP, Heart Issues, Dehydration",
+        "advice": "Lie down, consult doctor immediately"
+    }
+}
